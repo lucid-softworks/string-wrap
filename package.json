@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/string-wrap",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Wrap text to a maximum width while preserving words.",
   "keywords": [
     "javascript",
